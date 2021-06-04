@@ -12,5 +12,5 @@ Languages:
 
 -Python Version: 3.9.0
 
--MySQL Version: 
+-MySQL Version: 0.0.3
 
