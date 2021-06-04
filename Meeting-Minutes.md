@@ -35,10 +35,10 @@ Before Client Meeting:
 -Discussed installing tensorFlow for GPT-2
 https://github.com/openai/gpt-2/blob/master/DEVELOPERS.md
 
-'''
+```
 -pip install 
 https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.12.0-py3-none-any.whl
-'''
+```
 
 -Discussed client questions for meeting at 3
 
