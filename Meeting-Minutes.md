@@ -63,10 +63,148 @@ GPT-2
 
 -Can use a service layer
 
--Going to be given 10+ input(Datebase Related[Expected Output: Filename/Directory])
+-Going to be given 10+ input(Database Related[Expected Output: Filename/Directory])
 
 -Construct Lexical statements: Stretch goal
 
 -Can use own database(needs specific structure)
 
 -Meta data scanner
+
+---------------------------------------------------------
+
+## **_JUNE 8TH_**
+
+### Client Meeting 6.8.2021 4:30pm-5:00pm
+
+-Flask/Django Needed
+
+-Train Data for Tables and Columns
+
+-Train on sentence structure(How many users etc)
+
+-Ask Client Thursday about 3 different data sets
+
+-Login and Create new user fully functional
+
+-Web server may not properly interact with database
+
+-Web host may more than likely work with python 
+but host it elsewhere
+
+-PHP new Tech
+
+-GPT-2 TECH removed, replaced for GPT-3
+
+-Web Host new tech
+
+---------------------------------------------------------
+
+## **_JUNE 9TH_**
+
+### Haydar Meeting 6.8.2021 8:00am-9:00am
+
+-Make sure to create tasks for all team members
+
+-Be truthful about what's been done or not done with
+
+-Have tasks in github
+
+-Tasks should be assigned for each sprint to specific people(Milestones)
+
+-Make sure to have due dates and progress with it
+
+-"Fix Issue #3"
+
+-Connect code to the task
+
+-Put comments on who did what
+
+-Django already has login/logout
+
+-Develop table hierarchies
+
+-Complete SRS ASAP and include all tasks to spread across
+sprints
+
+-Ask Client if current progress is what he wants 
+
+-If so what could be done, if not what could be fixed
+
+-Task List and Configuration ASAP
+
+---------------------------------------------------------
+
+## **_JUNE 10TH_**
+
+### Group Meeting 6.10.2021 10:00am-11:00am
+
+-PHP admin workspace will only be that(Little to no PHP)
+
+-SQL Database will be main 
+
+-May change over to Visual Studio for IDE
+
+-Could be better to use MySQL
+
+### Client Meeting 6.10.2021 3:30pm-4:00pm
+
+-TCP-DS (used for transactions)
+
+-Industry standard, companies run their programs against it
+to test accuracy
+
+-Generates Datasets and tables needed(1GB)
+
+-Benchmarking suite as well
+
+-Appendix is most important to project(APPENDIX B)
+
+-Appendix A use for ref too
+
+-Can help to churn out 1:1 queries
+
+-Aim for 20 offshoot queries
+
+-Create questions based off of the business queries
+
+-Django works to have python interact with html
+
+-Generate data sets then create basic questions for yourself
+
+---------------------------------------------------------
+
+## **_JUNE 14TH_**
+
+### Group Meeting 6.14.2021 3:00pm-3:30pm
+
+-SRS Cards almost done
+
+-Have Parts in by 11:00 PM Tonight
+
+-Requirements being set out across this and the last sprint
+
+-Temp changes details of the response given
+
+-Application security for rejecting rogue SQL injections
+
+-Setting to allow switch between SQL Info/Questions
+
+-XAMPP MySQL server
+
+-NFR Application runtime
+
+-NFR Database Response Time
+
+-NFR Accuracy
+
+-User Roles
+
+-Another meeting at 5:00 PM Tuesday June 15th
+
+---------------------------------------------------------
+
+## **_JUNE 15TH_**
+
+### Group Meeting 6.15.2021 5:00pm-
+
