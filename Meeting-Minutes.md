@@ -2,7 +2,7 @@ Meeting minute documentation page
 
 ## **_JUNE 1ST_**
 
-Group Meeting 4:15PM-5:15PM
+### Group Meeting 4:15PM-5:15PM
 
 -Practice and last edits on Presentation at 6:00PM
 
@@ -204,7 +204,76 @@ to test accuracy
 
 ---------------------------------------------------------
 
-## **_JUNE 15TH_**
+## **_JUNE 16TH_**
 
-### Group Meeting 6.15.2021 5:00pm-
+### Haydar Meeting 8:20am-9:45am
+
+-GPT can be trained 
+
+-Database to store new db schemas is good 
+
+-Need corpse to train GPT 
+
+1. need big corpse for GPT - schema and questions 
+
+2. after obtaining corpse, split it into training and testing Ex. 80% for training, 20% for testing 
+
+3. give corpus as input to GPT 
+
+4. Raw input for English ?'s after training and testing, will be a connection to db that fetches schema and user question 
+
+**Ask user for database schema instead of for database connection 
+
+5. Wire everything up (A-Z) interface tied to functionality login, add new db, etc... 
+
+*study tenfold training / folding + machine learning Consolidate db for AI to one table 
+
+*Focus functional requirements / project focus around central purpose of application ^^^^^^^^^^^^^^^^^^^^^^^^ add these steps to FR 
+
+-FR 7 improve title 
+
+-FR 8 talk about our application, not about OpenAI 
+
+-merge FR 9 into FR 8 
+
+-FR 10 change title to like "change app" precondition=corpus to be tokenized 
+
+*One person's weekly task is to update the SRS and previous documents -remove entities from FR 
+
+*redo functional requirements completely 
+
+*redo ERD and DB structure
+
+-User login can be for users and admins
+
+-Be more specific with FR4. Connect to Database
+	~ Its connecting to its own database
+
+-Need corpse to train GPT(Database schemas)
+
+-Afterwards split into training and testing
+
+-Tenfold Training/folding technique
+
+-Give corpse as an input to GPT 
+
+-New input(raw input for English) will be used for testing
+
+-Will fetch schema from database
+
+-Wire everything(interface->functionality, login, db, etc)
+
+-Schema will be imported through text file
+
+-Talk more about the application as opposed to OpenAI
+
+-Precondition: question sent to the application
+
+-Mention the functionality of the program
+
+-Merge Output text box and Response Functional Requirements
+
+-Precondition for FR10 should be the corpse
+
+-Text box misleading for actual component for functionality 
 
