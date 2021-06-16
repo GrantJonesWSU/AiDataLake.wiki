@@ -226,9 +226,9 @@ to test accuracy
 
 5. Wire everything up (A-Z) interface tied to functionality login, add new db, etc... 
 
-*study tenfold training / folding + machine learning Consolidate db for AI to one table 
+-study tenfold training / folding + machine learning Consolidate db for AI to one table 
 
-*Focus functional requirements / project focus around central purpose of application ^^^^^^^^^^^^^^^^^^^^^^^^ add these steps to FR 
+-Focus functional requirements / project focus around central purpose of application ^^^^^^^^^^^^^^^^^^^^^^^^ add these steps to FR 
 
 -FR 7 improve title 
 
@@ -238,11 +238,11 @@ to test accuracy
 
 -FR 10 change title to like "change app" precondition=corpus to be tokenized 
 
-*One person's weekly task is to update the SRS and previous documents -remove entities from FR 
+-One person's weekly task is to update the SRS and previous documents -remove entities from FR 
 
-*redo functional requirements completely 
+-redo functional requirements completely 
 
-*redo ERD and DB structure
+-redo ERD and DB structure
 
 -User login can be for users and admins
 
