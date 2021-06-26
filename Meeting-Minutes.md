@@ -1,35 +1,35 @@
 Meeting minute documentation page
 
-## **_JUNE 1ST_**
+# **_JUNE 1ST_**
 
-### Group Meeting 4:15PM-5:15PM
+## Group Meeting 4:15PM-5:15PM
 
--Practice and last edits on Presentation at 6:00PM
+- Practice and last edits on Presentation at 6:00PM
 
 ---------------------------------------------------------
 
-## **_JUNE 2ND_**
+# **_JUNE 2ND_**
 
-### 6.2.2021 Grant Jones Documentation
+## 6.2.2021 Grant Jones Documentation
 
--Created codesandboxio project with Dylan and finalized React framework for development
+- Created codesandboxio project with Dylan and finalized React framework for development
 
--Installed GPT-2 tech stack
+- Installed GPT-2 tech stack
 
--Researched GPT-2
+- Researched GPT-2
 
 
-### Haydar Meeting 6.2.2021 8:00am-9:00am
+## Haydar Meeting 6.2.2021 8:00am-9:00am
 
 Before Client Meeting:
 
--Everyone research and get a good fundamental understanding of GPT-2, data lakes, and NLTK/NLP
+- Everyone research and get a good fundamental understanding of GPT-2, data lakes, and NLTK/NLP
 
--We should all do the sample code for NLP and GPT-2 soon
+- We should all do the sample code for NLP and GPT-2 soon
 
--Create document of questions we have for him
+- Create document of questions we have for him
 
-### Team Meeting 6.2.2021 9:00am-9:30am
+## Team Meeting 6.2.2021 9:00am-9:30am
 
 
 -Discussed installing tensorFlow for GPT-2
@@ -41,239 +41,324 @@ pip install https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.12.0-
 
 -Discussed client questions for meeting at 3
 
-### Client Meeting 6.2.2021 3:00pm-3:30
+## Client Meeting 6.2.2021 3:00pm-3:30
 
--Victor: Define Proposal, list expectations, etc
+- Victor: Define Proposal, list expectations, etc
 
--NDA: N/A
+- NDA: N/A
 
--VCS: Github
+- VCS: Github
 
--Downsize database searching
+- Downsize database searching
 
--Base GPT(NLP Preloaded), use to train
+- Base GPT(NLP Preloaded), use to train
 
--May use GPT-3 but may have to write to 
+- May use GPT-3 but may have to write to 
 Microsoft
 
--GPT-3 may be able to do more for SQL
+- GPT-3 may be able to do more for SQL
 
--SQL will query and send reports based on what it gets from 
+- SQL will query and send reports based on what it gets from 
 GPT-2
 
--Can use a service layer
+- Can use a service layer
 
--Going to be given 10+ input(Database Related[Expected Output: Filename/Directory])
+- Going to be given 10+ input(Database Related[Expected Output: Filename/Directory])
 
--Construct Lexical statements: Stretch goal
+- Construct Lexical statements: Stretch goal
 
--Can use own database(needs specific structure)
+- Can use own database(needs specific structure)
 
--Meta data scanner
+- Meta data scanner
 
 ---------------------------------------------------------
 
-## **_JUNE 8TH_**
+# **_JUNE 8TH_**
 
-### Client Meeting 6.8.2021 4:30pm-5:00pm
+## Client Meeting 6.8.2021 4:30pm-5:00pm
 
--Flask/Django Needed
+- Flask/Django Needed
 
--Train Data for Tables and Columns
+- Train Data for Tables and Columns
 
--Train on sentence structure(How many users etc)
+- Train on sentence structure(How many users etc)
 
--Ask Client Thursday about 3 different data sets
+- Ask Client Thursday about 3 different data sets
 
--Login and Create new user fully functional
+- Login and Create new user fully functional
 
--Web server may not properly interact with database
+- Web server may not properly interact with database
 
--Web host may more than likely work with python 
+- Web host may more than likely work with python 
 but host it elsewhere
 
--PHP new Tech
+- PHP new Tech
 
--GPT-2 TECH removed, replaced for GPT-3
+- GPT-2 TECH removed, replaced for GPT-3
 
--Web Host new tech
+- Web Host new tech
 
 ---------------------------------------------------------
 
-## **_JUNE 9TH_**
+# **_JUNE 9TH_**
 
-### Haydar Meeting 6.8.2021 8:00am-9:00am
+## Haydar Meeting 6.8.2021 8:00am-9:00am
 
--Make sure to create tasks for all team members
+- Make sure to create tasks for all team members
 
--Be truthful about what's been done or not done with
+- Be truthful about what's been done or not done with
 
--Have tasks in github
+- Have tasks in github
 
--Tasks should be assigned for each sprint to specific people(Milestones)
+- Tasks should be assigned for each sprint to specific people(Milestones)
 
--Make sure to have due dates and progress with it
+- Make sure to have due dates and progress with it
 
--"Fix Issue #3"
+- "Fix Issue #3"
 
--Connect code to the task
+- Connect code to the task
 
--Put comments on who did what
+- Put comments on who did what
 
--Django already has login/logout
+- Django already has login/logout
 
--Develop table hierarchies
+- Develop table hierarchies
 
--Complete SRS ASAP and include all tasks to spread across
+- Complete SRS ASAP and include all tasks to spread across
 sprints
 
--Ask Client if current progress is what he wants 
+- Ask Client if current progress is what he wants 
 
--If so what could be done, if not what could be fixed
+- If so what could be done, if not what could be fixed
 
--Task List and Configuration ASAP
+- Task List and Configuration ASAP
 
 ---------------------------------------------------------
 
-## **_JUNE 10TH_**
+# **_JUNE 10TH_**
 
-### Group Meeting 6.10.2021 10:00am-11:00am
+## Group Meeting 6.10.2021 10:00am-11:00am
 
--PHP admin workspace will only be that(Little to no PHP)
+- PHP admin workspace will only be that(Little to no PHP)
 
--SQL Database will be main 
+- SQL Database will be main 
 
--May change over to Visual Studio for IDE
+- May change over to Visual Studio for IDE
 
--Could be better to use MySQL
+- Could be better to use MySQL
 
-### Client Meeting 6.10.2021 3:30pm-4:00pm
+## Client Meeting 6.10.2021 3:30pm-4:00pm
 
--TCP-DS (used for transactions)
+- TCP-DS (used for transactions)
 
--Industry standard, companies run their programs against it
+- Industry standard, companies run their programs against it
 to test accuracy
 
--Generates Datasets and tables needed(1GB)
+- Generates Datasets and tables needed(1GB)
 
--Benchmarking suite as well
+- Benchmarking suite as well
 
--Appendix is most important to project(APPENDIX B)
+- Appendix is most important to project(APPENDIX B)
 
--Appendix A use for ref too
+- Appendix A use for ref too
 
--Can help to churn out 1:1 queries
+- Can help to churn out 1:1 queries
 
--Aim for 20 offshoot queries
+- Aim for 20 offshoot queries
 
--Create questions based off of the business queries
+- Create questions based off of the business queries
 
--Django works to have python interact with html
+- Django works to have python interact with html
 
--Generate data sets then create basic questions for yourself
-
----------------------------------------------------------
-
-## **_JUNE 14TH_**
-
-### Group Meeting 6.14.2021 3:00pm-3:30pm
-
--SRS Cards almost done
-
--Have Parts in by 11:00 PM Tonight
-
--Requirements being set out across this and the last sprint
-
--Temp changes details of the response given
-
--Application security for rejecting rogue SQL injections
-
--Setting to allow switch between SQL Info/Questions
-
--XAMPP MySQL server
-
--NFR Application runtime
-
--NFR Database Response Time
-
--NFR Accuracy
-
--User Roles
-
--Another meeting at 5:00 PM Tuesday June 15th
+- Generate data sets then create basic questions for yourself
 
 ---------------------------------------------------------
 
-## **_JUNE 16TH_**
+# **_JUNE 14TH_**
 
-### Haydar Meeting 8:20am-9:45am
+## Group Meeting 6.14.2021 3:00pm-3:30pm
 
--GPT can be trained 
+- SRS Cards almost done
 
--Database to store new db schemas is good 
+- Have Parts in by 11:00 PM Tonight
 
--Need corpse to train GPT 
+- Requirements being set out across this and the last sprint
 
-1. need big corpse for GPT - schema and questions 
+- Temp changes details of the response given
 
-2. after obtaining corpse, split it into training and testing Ex. 80% for training, 20% for testing 
+- Application security for rejecting rogue SQL injections
 
-3. give corpus as input to GPT 
+- Setting to allow switch between SQL Info/Questions
 
-4. Raw input for English ?'s after training and testing, will be a connection to db that fetches schema and user question 
+- XAMPP MySQL server
 
-**Ask user for database schema instead of for database connection 
+- NFR Application runtime
 
-5. Wire everything up (A-Z) interface tied to functionality login, add new db, etc... 
+- NFR Database Response Time
 
--study tenfold training / folding + machine learning Consolidate db for AI to one table 
+- NFR Accuracy
 
--Focus functional requirements / project focus around central purpose of application ^^^^^^^^^^^^^^^^^^^^^^^^ add these steps to FR 
+- User Roles
 
--FR 7 improve title 
+- Another meeting at 5:00 PM Tuesday June 15th
 
--FR 8 talk about our application, not about OpenAI 
+---------------------------------------------------------
 
--merge FR 9 into FR 8 
+# **_JUNE 16TH_**
 
--FR 10 change title to like "change app" precondition=corpus to be tokenized 
+## Haydar Meeting 8:20am-9:45am
 
--One person's weekly task is to update the SRS and previous documents -remove entities from FR 
+- GPT can be trained 
 
--redo functional requirements completely 
+- Database to store new db schemas is good 
 
--redo ERD and DB structure
+- Need corpse to train GPT 
 
--User login can be for users and admins
+	- 1. need big corpse for GPT - schema and questions 
 
--Be more specific with FR4. Connect to Database
-	~ Its connecting to its own database
+	- 2. after obtaining corpse, split it into training and testing Ex. 80% for training, 20% for testing 
 
--Need corpse to train GPT(Database schemas)
+	- 3. give corpus as input to GPT 
 
--Afterwards split into training and testing
+	- 4. Raw input for English ?'s after training and testing, will be a connection to db that fetches schema and user question 
 
--Tenfold Training/folding technique
+	- **Ask user for database schema instead of for database connection 
 
--Give corpse as an input to GPT 
+	- 5. Wire everything up (A-Z) interface tied to functionality login, add new db, etc... 
 
--New input(raw input for English) will be used for testing
+- study tenfold training / folding + machine learning Consolidate db for AI to one table 
 
--Will fetch schema from database
+- Focus functional requirements / project focus around central purpose of application ^^^^^^^^^^^^^^^^^^^^^^^^ add these steps to FR 
 
--Wire everything(interface->functionality, login, db, etc)
+- FR 7 improve title 
 
--Schema will be imported through text file
+- FR 8 talk about our application, not about OpenAI 
 
--Talk more about the application as opposed to OpenAI
+- Merge FR 9 into FR 8 
 
--Precondition: question sent to the application
+- FR 10 change title to like "change app" precondition=corpus to be tokenized 
 
--Mention the functionality of the program
+- One person's weekly task is to update the SRS and previous documents -remove entities from FR 
 
--Merge Output text box and Response Functional Requirements
+- redo functional requirements completely 
 
--Precondition for FR10 should be the corpse
+- redo ERD and DB structure
 
--Text box misleading for actual component for functionality 
+- User login can be for users and admins
 
+- Be more specific with FR4. Connect to Database
+	- Its connecting to its own database
+
+- Need corpse to train GPT(Database schemas)
+
+- Afterwards split into training and testing
+
+- Tenfold Training/folding technique
+
+- Give corpse as an input to GPT 
+
+- New input(raw input for English) will be used for testing
+
+- Will fetch schema from database
+
+- Wire everything(interface->functionality, login, db, etc)
+
+- Schema will be imported through text file
+
+- Talk more about the application as opposed to OpenAI
+
+- Precondition: question sent to the application
+
+- Mention the functionality of the program
+
+- Merge Output text box and Response Functional Requirements
+
+- Precondition for FR10 should be the corpse
+
+- Text box misleading for actual component for functionality 
+
+# **_JUNE 17TH_**
+
+## Group Meeting 1:00pm-1:30pm
+
+- Someone needs to figure out how to build gpt corpse
+(Link to database and make samples)
+
+- Upload a schema through a text file
+
+- Contain userID, NameofVlalueBeingEvaled, DataType, Boolean Value
+
+- Arbitrary grouping numbers
+
+- Table also needs to be based on Tags to determine or weigh values 
+in a sentence
+
+- Researching creating an API vs python
+
+### Tasks
+
+- Fill out what we've done for the week(Everyone)
+
+## Client Meeting 3:30pm-4:00pm
+
+- Complete Business aspect of development
+
+- Industry standard benchmarks to be mentioned in presentations
+
+- Translate schema into a standardized one that it can read
+
+- Then process it to go into the system
+
+- Databases are sometimes based on each other
+(need to ask for specifics)
+
+- Use TCP DS in the tools
+
+- Import data and create schema into a database
+
+- One makes databases, other creates translator
+
+- May have to cut some FR/NFR
+
+- Generate Weekly Milestones for Client
+
+# **_JUNE 21ST_**
+
+## Group Meeting 7:30pm-8:00pm
+
+- Schema and examples of how to create sql statement 
+for training GPT-3
+
+- New push from grant will be pushed tonight
+(Working Web page with templates)
+
+- Need a database(input database) for program
+
+# **_JUNE 24TH_**
+
+## Client Meeting 3:30pm-4:00pm
+
+### Tips
+
+- Have tasks in a special kind of document that list
+	- What needs to be done
+	- What the status of it is
+	- Who is doing the task
+
+### Criticisms
+
+- Needs a tabular format
+- Need an overall format to go by
+- Make sure everyone is on the same page in terms of progress
+
+### Progress
+
+- Link GPT-3 to program
+- Started work on (user)Database side
+- Can upload a txt file for database schema
+- Prompts user to insert kind of database
+- UI partially styled
+
+### Goals
+
+- Be able to spit out generated responses
