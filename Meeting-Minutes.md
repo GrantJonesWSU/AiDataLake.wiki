@@ -362,3 +362,82 @@ for training GPT-3
 ### Goals
 
 - Be able to spit out generated responses
+
+# **_JUNE 28TH_**
+
+## Group Meeting 10:00am-10:30am
+
+### Tasks
+
+- Work on Design Doc
+
+# **_JUNE 29TH_**
+
+## Class Meeting 6:00pm-8:45pm
+
+### Comments
+
+- Talk about paradigm, protocol, etc.
+- Revise API diagrams
+- Indicate what's the participation constraint or none
+- Change Alternative flow for UC-1(Another way to do it)
+- Change 2nd sequence diagram 
+- Class diagram need to communicate with an "Object"
+- Refactor Class diagram
+- Arrows -> implementation for class diagram
+- Revise and look at Arrow use in Class Diagram
+
+# **_JUNE 30TH_**
+
+## Haydar Meeting 8:30am-9:30am
+
+- On GitHub add notes for Omari doing all the documentation work. Show what you did w/ the schedule and explain the importance of the role
+- Create functional requirements that list everything Grant has done specifically
+- FR1-3,4,6
+- Add Functional Requirements
+
+- Hardware architecture: what hardware you need and how you are going to integrate it (EC. django hosted w apache/linux or things like that)
+- Software architecture: discuss paradigm you're using to develop software 
+	- Model view view model -> MVVM/MVVC
+	- Needs to contain design pattern/paradigm & maintain code over it
+- Communication architecture: missing, needs to include protocol. technical document needs to include
+- Performance: blank, needs to be done
+
+- Sequence diagrams: 
+	- Logging in: has same levels not denoting a data flow, just a visual observation
+
+- API: Mention API we are using in our project
+	- GPT3 is hosted in Microsoft server and we are using specific token to access = API
+	- Authentication through Gmail = proper API
+	- Different parameters to an external link
+
+
+*Excluding Django's functionality for GET/POST, using very low level
+
+## Group Meeting 3:30pm-4:00pm
+
+### Topics of discussion
+- Haydar Meeting Outcome
+- Planning Future Work
+- Schedule w Amazon Client 
+
+### Work Plan
+FR Items:
+- Need to make form submissions not route to a new page (Ec. home/formName needs to just refresh home)
+- Add table to db for structuring new table information (GRANT)
+- Create SQL in django to add new table to above table (GRANT)
+- Login functionality - All facets (DYLAN)
+- Write system errors and outputs to the UI (Anyone)
+- GPT training (Francis)
+- GPT adddition of location (WANT TO DO BUT WAS RECCOMENDED WE REMOVE, CREATE AS A REACH GOAL)
+- Testing all components
+    - File upload: many different TCP-DS sql files
+    - GPT: test on those file structures and generate accuracy
+    - Timing: time speed
+    - Unit testing: create plan to do so
+
+
+Documentation Items:
+- Redo parts in Design document that were wrong according to notes from Haydar meeting, redo your parts under guideline of his reccomendations
+- Clean up github majorly!
+
