@@ -441,3 +441,38 @@ Documentation Items:
 - Redo parts in Design document that were wrong according to notes from Haydar meeting, redo your parts under guideline of his reccomendations
 - Clean up github majorly!
 
+# **_JULY 6TH_**
+
+## Class Prototype 2 Meeting 6:00-8:00pm
+
+### TO DO
+
+- Finalize DB
+
+- Everyone have running structure of project
+
+- Outline FR requirements
+
+- Update github
+
+- Update old documents
+
+- Integrate the sign in and sign out features
+
+- User login writing to database
+
+- User login styled in conjunction with the rest of the project
+
+- Data tables for output of functionality buttons
+
+- Query outputs
+
+- Style outputs
+
+- Form resetting
+
+- System messages
+
+- *TCP-DS training for GPT3
+
+- multi db training for TestAI
